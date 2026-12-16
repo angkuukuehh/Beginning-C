@@ -13,7 +13,7 @@ int main(void)                              // This identifies the function main
     The compiler handles these directives during an initial preprocessing phase
     before the compilation process starts.
     The header file defines information about some of the functions that are provided
-    by the C standard library. In general, header files specift information that the 
+    by the C standard library. In general, header files specify information that the 
     compiler uses to integrate any predefined functions or other global objects within a program.
     stdio.h contains information that the compiler needs to understand what printf() means, as 
     well as other functions that deal with input and output.
