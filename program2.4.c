@@ -31,6 +31,13 @@ int main(void)
     int cats;
     This creates the variable called cats, but its value will be whatever was
     left in memory from the last program that used this memory.
+
+    int cats = 2;
+    This statement declares cats as type int and set its initial value to 2.
+    Initializing variables as you declare them avoids any doubt about what the
+    initial values are. Avoid leaving spurious values for variables when 
+    creating them, which reduces the chance of computer crashing when things do
+    go wrong. Always initialize variables even if it is just 0.
 */
 
 /*
