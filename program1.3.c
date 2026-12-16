@@ -1,9 +1,9 @@
 /* Program 1.3 Another Simple C Program - Display a Quotation */
-#include <stdio.h>
+#include <stdio.h>                          // This is a preprocessor directive
 
-int main(void)
-{
-    printf("Beware the Ides of March!");
+int main(void)                              // This identifies the function main()
+{                                           // This line marks the beginning of main()
+    printf("Beware the Ides of March!");    // This line outputs a quotation
 
-    return 0;
-}
+    return 0;                               // This line returns control to the operating system
+}                                           // This marks the end of main()
