@@ -9,6 +9,7 @@ int main(void)
 }
 
 /*
+    Control Characters
     The backslash (\) indicates the start of an escape sequence. The character following 
     the backslash indicates what character the escape sequence represents.
     Example if you want to type a backslash, it would be two backslash \\.
