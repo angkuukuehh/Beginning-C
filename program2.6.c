@@ -19,3 +19,16 @@ int main(void)
 
     return 0;
 }
+
+/*
+    Division
+    If both operands have different signs, the results is always negative.
+    -45/7 & 45/-7 = -6
+    If both operands have same signs, the results is always positive.
+    45/7 & -45/-7 = 6
+
+    Modulus
+    Sign of the result is always the same as the left operand.
+    45 % -7 = 3
+    -45 % 7 = -3
+*/
