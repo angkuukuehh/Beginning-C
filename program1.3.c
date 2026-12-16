@@ -24,10 +24,10 @@ int main(void)                              // This identifies the function main
     main() - a program always starts execution from the beginning of this function.
     The integer value that is returned when the execution of main() ends represents a code that is 
     returned to the operating system that indicates the program state.
-    () parenthese enclose a definition of what information is to be transferred to main() when it 
+    () parenthese - enclose a definition of what information is to be transferred to main() when it 
     starts executing.
 
     void - signifies no data can be transferred to main() 
 
-    return 0 - indicate program terminated normally; non zero value indicate abnormal return.
+    return 0 indicates program terminated normally; non zero value indicates abnormal return.
 */
