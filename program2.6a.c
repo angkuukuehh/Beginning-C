@@ -5,9 +5,18 @@ int main(void)
 {
     // same value
     int d = 25;
-    int b = 0b11001;    // C23
+    int b = 0b11001;            // C23
 
     printf("== %b\n", b);
+
+    int million = 1'000'000;    // Delimiter used will be ignored by compiler
+    printf("A million %d.\n", million);
+
+    int c = 0b10'10'10'10;      // C23
+    printf("Binary %b\n", c);
+
+    unsigned long long prime = 1'234'567'654'321'234'567llu;
+    printf("Prime = %lld\n", prime);
 
     return 0;
 }
@@ -36,4 +45,11 @@ int main(void)
     36-bit words, so a words was a multiple of 3 bits.
     Do not put leading zero in integers unless speciifing octal values.
     Starts with 0 i.e. 014 = decimal 12
+*/
+
+/*
+    Digit Separators
+    Single quote (') digit separators for binary/hex/int are optional since 
+    C23.
+    Known as delimiter, used between digits and ignored by compiler.
 */
