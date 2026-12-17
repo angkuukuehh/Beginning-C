@@ -26,4 +26,6 @@ int main(void)
 /*
     Identifiers in a #define directive are in capital letters.
     All substitutions will be made before compling the program.
+    It is a sequence of characters that replaces all occurrences of the 
+    same identifier in the code, without regard if it makes sense. 
 */
