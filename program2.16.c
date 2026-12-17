@@ -15,7 +15,6 @@ int main(void)
     char ex2 = second - 1;      // Subtract 1 from 'B'
     char ex3 = last + 2;        // Add 2 to 'Z'
     
-
     bool invalid = true;
 
     printf("Character values       %-5c%-5c%-5c\n", ex1, ex2, ex3);
