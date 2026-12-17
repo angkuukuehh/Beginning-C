@@ -21,5 +21,6 @@ int main(void)
 
 /*
     const
-    
+    The compiler will check the code for attempts to change the variable that 
+    were declared as const, and flag it is it discovers an attempt.
 */
