@@ -1,4 +1,4 @@
-/* Program 2.13 Choosing the correct type for the job */
+/* Program 2.13 Choosing the correct type for the job 1 */
 #include <stdio.h>
  
 int main(void)
