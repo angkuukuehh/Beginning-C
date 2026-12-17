@@ -12,6 +12,10 @@ int main(void)
 }
 
 /*
+    Error:
+    The number of elements in an array must be known at compile time.
+    In this case, const is read-only after initialization.
+
     Variable-sized object may not be initialized expect with an empty 
     initializer
 */
