@@ -28,5 +28,4 @@ int main(void)
     cast - An explicit conversion from one type to another.
     It is better to put explicit conversion wherever conversions that may 
     result in information being lost.
-
 */
