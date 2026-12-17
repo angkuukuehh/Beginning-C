@@ -22,9 +22,11 @@ int main(void)
     signed type char - -128 to +127
 
     Character constant
-    A character written bettween single quotes.
+    A character written between single quotes.
     char letter = 'A';
     char tab = '\t';
+    Double Quotes ("") will cause compile error because you cannot assign a 
+    string to a single-character variable.
 
     char letter = 'C';      // letter contains the decimal code value 67
     letter = letter + 3;    // letter now contains 70, which is 'F'
