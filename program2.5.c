@@ -18,7 +18,7 @@ int main(void)
     printf("\nI have eaten %d more. Now there are %d cookies left\n", eaten, cookies);
 
     /* 
-        Cound also be written as 
+        Could also be written as 
         printf("\nI have eaten %d more. "
                 "There are %d cookies left",
                 eaten, cookies); 
