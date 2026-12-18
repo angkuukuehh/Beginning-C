@@ -12,6 +12,7 @@ int main(void)
 }
 
 /*
+    printf("My salary is %d.\n", salary);   // 2 argument inside printf
     Argument 1 - control string, string literal
 
     Conversion specifier
