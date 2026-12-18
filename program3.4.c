@@ -10,14 +10,25 @@ int main(void)
 
     // Check whether the input is uppercase
     if (letter >= 'A')                      // Is it A or greater?
+    {
         if (letter <= 'Z')                  // Is it Z or lower?
         {
-            letter = letter - 'A' +'a';     
+            letter = letter - 'A' + 'a';     
 
             printf("You entered an uppercase %c\n", letter);
         }
         else                                // Not a capital letter
-            printf("Try using a shift key! I want a capital letter.\n");
+        {
+            if (letter >= 'a')
+            {
+                if (letter <= 'z')
+                {
+                    printf("Try using a shift key! I want a capital letter.\n");
+                }
+            }
+            printf("You didn't enter a letter\n");  
+        }
+    } 
     else
         printf("You didn't enter a letter\n");
         
@@ -25,9 +36,14 @@ int main(void)
 }
 
 /*
+    Convert Uppercase to Lowercase
+    letter = letter - 'A' + 'a';
     To convert to lowercase, subtract the character code for 'A' from letter 
     and add the character code for 'a'. If letter contained 'A', subtracting 
-    'A' would produce 0, and adding 'a'would result in 'a'.
+    'A' would produce 0, and adding 'a' would result in 'a'.
     If letter contained 'B', subtracting 'A' would produce 1, and adding 'a' 
     would result in the code for 'b'.
+
+    Convert Lowercase to Uppercase
+    letter = letter - 'a' + 'A';
 */
