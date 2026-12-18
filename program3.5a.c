@@ -16,3 +16,12 @@ int main(void)
 
     return 0;
 }
+
+/*
+    #include <ctype.h>
+    isalpha() - check if is single alphabet character
+    isupper() - check if character is uppercase
+    islower() - check if character is lowercase
+    toupper() - convert character from lowercase to uppercase
+    tolower() - convert character from uppercase to lowercase
+*/
