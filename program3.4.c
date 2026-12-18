@@ -5,7 +5,7 @@
 int main(void)
 {
     char letter = 0;                        // Stores a character
-    printf("Enter an uppercase letter:");   // Prompt for input
+    printf("Enter an uppercase letter: ");  // Prompt for input
     scanf("%c", &letter);                   // Read a character
 
     // Check whether the input is uppercase
