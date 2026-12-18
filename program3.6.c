@@ -37,4 +37,6 @@ int main(void)
         x = 25;
     else
         x = 50;
+
+    printf("You have %d pet%s.", pets, pets == 1 ? "" : "s");
 */
